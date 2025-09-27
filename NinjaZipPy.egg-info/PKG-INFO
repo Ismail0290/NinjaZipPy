@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: NinjaZipPy
+Version: 0.1.0
+Summary: NinjaZipPy - minimal 7z zip/unzip CLI
+Author: Ismail Sheikh
+Requires-Dist: py7zr
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary
